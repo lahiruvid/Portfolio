@@ -1,22 +1,11 @@
 # Portfolio — Lahiru Abeykoon
 
-Senior Full-Stack Engineer profile (Java / React) for academic and engineering applications.
+Full-Stack Software Engineer profile (Java / Spring Boot / React) for remote engineering applications.
 
-**Live site (use this in Europass → Website):**  
-https://lahiruvid.github.io/Portfolio/
+Live site: https://lahiruvid.github.io/Portfolio/
 
-## Sections
+## Highlights
 
-- Hero — Senior Full-Stack Engineer positioning + MSc CS (Poland)
-- Featured Engineering — ArkaTask + Wix → Shopify migrator
-- Experience — Care Systems (enterprise healthcare)
-- Skills — Backend / Frontend / Cloud·DevOps
-- About + Contact
-
-## Local preview
-
-Open `index.html` or serve the folder:
-
-```bash
-npx serve .
-```
+- 4 years 9 months production experience (Care Systems, Apr 2021 – Jan 2026)
+- Live products: [ArkaTasks](https://arkataskswebsite.pages.dev/buy/) · [Chrome extension](https://chromewebstore.google.com/detail/cbnhiggaonagmolcfjgljolmdihdiicn)
+- Available immediately · Remote from Sri Lanka
