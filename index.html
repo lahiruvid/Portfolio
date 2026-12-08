@@ -5,16 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Lahiru Abeykoon — Full-Stack Software Engineer (Java & React). Enterprise healthcare SaaS, microservices, remote delivery for US & EU clients."
+      content="Lahiru Abeykoon — Java & Spring Boot engineer (full-stack with React). Microservices with Kafka, AWS and Terraform. Open to roles in Italy with visa sponsorship, or remote."
     />
-    <title>Lahiru Abeykoon — Full-Stack Software Engineer</title>
+    <meta property="og:title" content="Lahiru Abeykoon — Java & Spring Boot Engineer" />
+    <meta
+      property="og:description"
+      content="Nearly 5 years building enterprise Spring Boot microservices. Live projects, public code, open to Italy (visa sponsorship) or remote."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/lahiru-profile.png" />
+    <meta name="theme-color" content="#f6f3ee" />
+    <title>Lahiru Abeykoon — Java &amp; Spring Boot Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=20260902a" />
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="./styles.css?v=20261209a" />
   </head>
   <body data-theme="light">
     <a class="skip" href="#content">Skip to content</a>
@@ -22,11 +31,11 @@
     <header class="header">
       <div class="container header__inner">
         <a class="brand" href="#top" aria-label="Back to top">
-          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__mark" aria-hidden="true">LA</span>
           <span class="brand__text">Lahiru Abeykoon</span>
         </a>
 
-        <nav class="nav" aria-label="Primary">
+        <nav class="nav" id="nav" aria-label="Primary">
           <a href="#projects" data-i18n="nav.projects">Projects</a>
           <a href="#experience" data-i18n="nav.experience">Experience</a>
           <a href="#skills" data-i18n="nav.skills">Skills</a>
@@ -42,9 +51,9 @@
           <button class="iconbtn" id="themeToggle" type="button" aria-label="Toggle theme">
             <span class="iconbtn__dot" aria-hidden="true"></span>
           </button>
-          <a class="btn btn--primary" href="https://github.com/lahiruvid" target="_blank" rel="noreferrer" data-i18n="cta.github">
-            GitHub
-          </a>
+          <button class="iconbtn menubtn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+            <span class="menubtn__bars" aria-hidden="true"></span>
+          </button>
         </div>
       </div>
     </header>
@@ -52,43 +61,27 @@
     <main id="content">
       <section class="hero" id="top">
         <div class="container hero__inner">
-          <div class="hero__copy">
-            <p class="eyebrow" data-i18n="hero.eyebrow">Full-Stack Software Engineer | Java &amp; React Specialist</p>
+          <div class="hero__copy reveal">
+            <p class="status">
+              <span class="status__dot" aria-hidden="true"></span>
+              <span data-i18n="hero.status">Open to roles in Italy (visa sponsorship) or remote</span>
+            </p>
             <h1>
-              <span data-i18n="hero.h1">Full-Stack Software Engineer | Java &amp; React Specialist</span>
+              Lahiru Abeykoon
+              <span class="h1__sub" data-i18n="hero.h1">Java &amp; Spring Boot engineer who ships to production.</span>
             </h1>
-            <p class="lead">
-              <span data-i18n="hero.lead">
-                Building high-performance enterprise platforms and scalable microservices. 4 years 9 months production experience — available immediately for remote roles with international clients.
-              </span>
+            <p class="lead" data-i18n="hero.lead">
+              Nearly 5 years building enterprise microservices with Spring Boot, Kafka and React for US clients. I also run my own product end to end: Terraform, Docker and CI/CD on AWS.
             </p>
 
             <div class="hero__cta">
-              <a
-                class="btn btn--primary"
-                href="https://github.com/lahiruvid"
-                target="_blank"
-                rel="noreferrer"
-                data-i18n="cta.architecture"
-              >
-                View Engineering Architecture
-              </a>
-              <a class="btn btn--ghost" href="#projects" data-i18n="cta.viewProjects">Featured engineering</a>
-              <a class="btn btn--secondary" href="#contact" data-i18n="cta.contact">Contact</a>
-            </div>
-
-            <div class="chips" aria-label="Quick highlights">
-              <span class="chip" data-i18n="chip.years">4y 9m production engineering</span>
-              <span class="chip" data-i18n="chip.avail">Available immediately</span>
-              <span class="chip" data-i18n="chip.health">Healthcare SaaS</span>
-              <span class="chip" data-i18n="chip.api">Spring Boot microservices</span>
-              <span class="chip" data-i18n="chip.rank">A/L Island Rank 46</span>
+              <a class="btn btn--primary" href="#projects" data-i18n="cta.viewProjects">See my work</a>
+              <a class="btn btn--secondary" href="./assets/Lahiru_Abeykoon_CV.pdf" download data-i18n="cta.cv">Download CV</a>
+              <a class="btn btn--ghost" href="#contact" data-i18n="cta.contact">Contact</a>
             </div>
 
             <div class="hero__links">
-              <a class="link" href="https://www.linkedin.com/in/lahiru-abeykoon-052228202" target="_blank" rel="noreferrer">
-                LinkedIn
-              </a>
+              <a class="link" href="https://www.linkedin.com/in/lahiru-abeykoon-052228202" target="_blank" rel="noreferrer">LinkedIn</a>
               <a class="link" href="https://github.com/lahiruvid" target="_blank" rel="noreferrer">GitHub</a>
               <button class="link link--button" type="button" id="copyEmail" data-copy="lahiruvid@gmail.com">
                 <span data-i18n="link.copyEmail">Copy email</span>
@@ -97,137 +90,119 @@
             </div>
           </div>
 
-          <aside class="hero__card" aria-label="Profile card">
-            <div class="card">
-              <div class="card__top">
-                <div class="avatar" aria-hidden="true">
-                  <span class="avatar__ring"></span>
-                  <img class="avatar__img" src="./assets/lahiru-profile.png" alt="Lahiru Abeykoon profile photo" />
-                </div>
-                <div class="card__meta">
-                  <div class="card__name">Lahiru Abeykoon</div>
-                  <div class="card__role" data-i18n="card.role">Full-Stack Software Engineer</div>
-                  <div class="card__loc" data-i18n="card.loc">Sri Lanka • Remote • Open to EU/UK clients</div>
-                </div>
+          <aside class="hero__card reveal" aria-label="Profile card">
+            <div class="card profile">
+              <div class="profile__photo">
+                <img src="./assets/lahiru-profile.png" alt="Lahiru Abeykoon profile photo" />
               </div>
-
+              <div class="card__name">Lahiru Abeykoon</div>
+              <div class="card__role" data-i18n="card.role">Software Engineer · Java, Spring Boot, React</div>
+              <div class="card__loc" data-i18n="card.loc">Sri Lanka · relocating to Italy with sponsorship, or remote</div>
               <div class="card__grid" role="list">
                 <div class="stat" role="listitem">
                   <div class="stat__k">4y 9m</div>
-                  <div class="stat__v" data-i18n="stat.software">Software engineering</div>
+                  <div class="stat__v" data-i18n="stat.exp">Production experience</div>
                 </div>
                 <div class="stat" role="listitem">
-                  <div class="stat__k">Backend</div>
-                  <div class="stat__v">Java · Spring Boot</div>
+                  <div class="stat__k">Java 21</div>
+                  <div class="stat__v">Spring Boot 3.4</div>
                 </div>
                 <div class="stat" role="listitem">
-                  <div class="stat__k">Frontend</div>
-                  <div class="stat__v">React · Next.js</div>
+                  <div class="stat__k">Kafka</div>
+                  <div class="stat__v">+ RabbitMQ</div>
                 </div>
                 <div class="stat" role="listitem">
-                  <div class="stat__k">Cloud</div>
-                  <div class="stat__v">AWS · Docker · CI/CD</div>
+                  <div class="stat__k">AWS</div>
+                  <div class="stat__v">Terraform · Docker</div>
                 </div>
-              </div>
-
-              <div class="card__footer">
-                <a class="btn btn--secondary btn--full" href="#contact" data-i18n="nav.contact">Contact</a>
               </div>
             </div>
           </aside>
         </div>
-
-        <div class="hero__bg" aria-hidden="true">
-          <div class="glow glow--a"></div>
-          <div class="glow glow--b"></div>
-          <div class="grid"></div>
-        </div>
+        <div class="hero__bg" aria-hidden="true"><div class="grid"></div></div>
       </section>
 
       <section class="section" id="projects">
         <div class="container">
-          <div class="section__head">
-            <h2 data-i18n="projects.h2">Featured Engineering</h2>
+          <div class="section__head reveal">
+            <p class="kicker" data-i18n="projects.kicker">Selected work</p>
+            <h2 data-i18n="projects.h2">Projects</h2>
             <p class="muted" data-i18n="projects.sub">
-              Production systems and tooling — architecture, reliability, and delivery.
+              Real systems with public code. Each one has a link you can open.
             </p>
           </div>
 
-          <div class="cards cards--featured">
-            <article class="pcard pcard--featured">
+          <article class="pcard pcard--hero reveal">
+            <div class="pcard__top">
+              <p class="badge" data-i18n="feat.badge1">Independent project · in production</p>
+              <h3>ArkaTasks</h3>
+              <p class="pcard__sub" data-i18n="feat.arka.p">
+                Task and notification system for a small Italian service company (20+ staff). Staff get their daily tasks and reminders automatically instead of by hand on paper and WhatsApp. The client uses it in production.
+              </p>
+            </div>
+
+            <div class="arch" role="img" aria-label="Architecture: Next.js app on Cloudflare Pages talks to Supabase. Supabase writes events to an outbox. A Spring Boot service on AWS verifies the JWT, reads the outbox and sends notifications.">
+              <div class="arch__node"><b>Next.js 15</b><span>Cloudflare Pages</span></div>
+              <div class="arch__arrow" aria-hidden="true">→</div>
+              <div class="arch__node"><b>Supabase</b><span>PostgreSQL · Auth · RLS</span></div>
+              <div class="arch__arrow" aria-hidden="true">→</div>
+              <div class="arch__node"><b>Outbox</b><span>transactional relay</span></div>
+              <div class="arch__arrow" aria-hidden="true">→</div>
+              <div class="arch__node arch__node--accent"><b>Spring Boot 3.4</b><span>Java 21 · Nginx · Docker on AWS</span></div>
+            </div>
+
+            <ul class="pcard__bullets">
+              <li data-i18n="feat.arka.b1">JWTs are verified offline against the project's signing keys (RS256 / ES256; HS256 refused), so no extra call to the auth service.</li>
+              <li data-i18n="feat.arka.b2">An idempotent transactional outbox means a notification is never lost or sent twice. A scheduled relay retries failed ones.</li>
+              <li data-i18n="feat.arka.b3">Infrastructure as code: Terraform builds the AWS server, and GitHub Actions runs 38 automated tests, builds the image, and deploys over SSH.</li>
+              <li data-i18n="feat.arka.b4">Also built and tested on two scale-up branches: AWS (Kafka, RabbitMQ, Eureka, Resilience4j) and Oracle Always Free (Ampere ARM).</li>
+            </ul>
+
+            <div class="tags" aria-label="Technologies">
+              <span>Java 21</span><span>Spring Boot 3.4</span><span>Kafka</span><span>RabbitMQ</span><span>Supabase</span><span>Next.js 15</span><span>Terraform</span><span>Docker</span><span>GitHub Actions</span><span>Nginx</span>
+            </div>
+
+            <div class="pcard__actions">
+              <a class="btn btn--primary" href="https://arkataskswebsite.pages.dev/buy/" target="_blank" rel="noreferrer" data-i18n="feat.arka.live">Live product</a>
+              <a class="btn btn--ghost" href="https://github.com/lahiruvid/ArkaTask-notification" target="_blank" rel="noreferrer" data-i18n="feat.arka.repo">Source code</a>
+            </div>
+          </article>
+
+          <div class="cards">
+            <article class="pcard reveal">
               <div class="pcard__top">
-                <p class="badge" data-i18n="feat.badge1">Enterprise SaaS</p>
-                <h3 data-i18n="feat.arka.h3">ArkaTask — Enterprise Workforce System</h3>
-                <p class="muted" data-i18n="feat.arka.p">
-                  Full-stack SaaS for Italian market. Java/Spring Boot backend with React frontend. Features automated PDF generation, WhatsApp integration, and Supabase sync.
+                <p class="badge" data-i18n="feat.badge3">Personal project</p>
+                <h3>NextVisit</h3>
+                <p class="muted" data-i18n="feat.nv.p">
+                  Reminder service for small hospitality businesses such as Italian B&amp;Bs. It records a visit and sends the returning-visit reminder automatically.
                 </p>
               </div>
               <ul class="pcard__bullets">
-                <li data-i18n="feat.arka.b1">Cloud sync, offline-safe local state, and disaster-recovery backups</li>
-                <li data-i18n="feat.arka.b2">Scheduling, reporting, and multi-device operations for field teams</li>
-                <li data-i18n="feat.arka.b3">Deployed as a static frontend with managed cloud data layer</li>
+                <li data-i18n="feat.nv.b1">Two Spring Boot 3.4 services: a visit-api that publishes to Kafka (hexagonal ports, Kafka adapter) and a worker that sends the reminder through RabbitMQ.</li>
               </ul>
+              <div class="tags"><span>Java 21</span><span>Kafka</span><span>RabbitMQ</span><span>Spring Data JPA</span><span>PostgreSQL</span><span>React</span></div>
               <div class="pcard__actions">
-                <a
-                  class="btn btn--primary"
-                  href="https://arkataskswebsite.pages.dev/buy/"
-                  target="_blank"
-                  rel="noreferrer"
-                  data-i18n="feat.arka.live"
-                >
-                  Live product
-                </a>
-                <a
-                  class="btn btn--ghost"
-                  href="https://okithaservicesrlitaly.pages.dev"
-                  target="_blank"
-                  rel="noreferrer"
-                  data-i18n="feat.arka.app"
-                >
-                  App login
-                </a>
-                <a
-                  class="btn btn--ghost"
-                  href="https://github.com/lahiruvid/arkatask"
-                  target="_blank"
-                  rel="noreferrer"
-                  data-i18n="feat.arka.repo"
-                >
-                  GitHub
-                </a>
+                <a class="btn btn--primary" href="https://github.com/lahiruvid/nextvisit" target="_blank" rel="noreferrer" data-i18n="feat.nv.repo">Source code</a>
               </div>
             </article>
 
-            <article class="pcard pcard--featured">
+            <article class="pcard reveal">
               <div class="pcard__media">
-                <img
-                  src="./assets/wixport-desktop.png"
-                  alt="WixPort Pro Chrome extension screenshot"
-                  loading="lazy"
-                />
+                <img src="./assets/wixport-desktop.png" alt="Wix to Shopify Magic Formatter Chrome extension screenshot" loading="lazy" />
               </div>
               <div class="pcard__top">
-                <p class="badge" data-i18n="feat.badge2">Browser tooling</p>
-                <h3 data-i18n="feat.wix.h3">Wix to Shopify Migrator</h3>
+                <p class="badge" data-i18n="feat.badge2">Chrome extension · live</p>
+                <h3 data-i18n="feat.wix.h3">Wix to Shopify Magic Formatter</h3>
                 <p class="muted" data-i18n="feat.wix.p">
-                  Production Chrome Extension for automated e-commerce data migration.
+                  Chrome extension that reads Wix product pages and turns them into clean Shopify imports.
                 </p>
               </div>
               <ul class="pcard__bullets">
-                <li data-i18n="feat.wix.b1">Local CSV processing with smart field mapping and HTML cleanup</li>
-                <li data-i18n="feat.wix.b2">Privacy-first: data stays in the browser</li>
-                <li data-i18n="feat.wix.b3">Built for reliable Wix → Shopify catalog transfers</li>
+                <li data-i18n="feat.wix.b1">Uses native Extension APIs to parse, normalise and migrate content blocks, cutting merchant migration time.</li>
+                <li data-i18n="feat.wix.b2">Privacy-first: data stays in the browser.</li>
               </ul>
               <div class="pcard__actions">
-                <a
-                  class="btn btn--primary"
-                  href="https://chromewebstore.google.com/detail/cbnhiggaonagmolcfjgljolmdihdiicn?utm_source=item-share-cb"
-                  target="_blank"
-                  rel="noreferrer"
-                  data-i18n="feat.wix.live"
-                >
-                  Chrome Web Store
-                </a>
+                <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/cbnhiggaonagmolcfjgljolmdihdiicn?utm_source=item-share-cb" target="_blank" rel="noreferrer" data-i18n="feat.wix.live">Chrome Web Store</a>
               </div>
             </article>
           </div>
@@ -236,29 +211,29 @@
 
       <section class="section section--alt" id="experience">
         <div class="container">
-          <div class="section__head">
+          <div class="section__head reveal">
+            <p class="kicker" data-i18n="exp.kicker">Where I have worked</p>
             <h2 data-i18n="exp.h2">Experience</h2>
-            <p class="muted" data-i18n="exp.sub">
-              Enterprise delivery, clean architecture, and mentoring.
-            </p>
           </div>
 
           <div class="timeline">
-            <article class="titem titem--featured">
-              <div class="titem__role">
-                <p class="badge" data-i18n="exp.badge">Primary role</p>
-                <h3 data-i18n="exp.role1">Software Engineer</h3>
-                <p class="muted">
-                  <span data-i18n="exp.company1">Care Systems South Asia (Remote — New York, USA) • Apr 2021 — Jan 2026</span>
-                </p>
+            <article class="titem reveal">
+              <div class="titem__meta">
+                <p class="titem__date">Apr 2021 — Jan 2026</p>
+                <p class="muted" data-i18n="exp.len">4 years 9 months</p>
               </div>
-              <ul class="titem__bullets">
-                <li data-i18n="exp.b11">Migrated legacy monolithic architecture to Spring Boot microservices.</li>
-                <li data-i18n="exp.b12">Optimized React.js frontend performance, reducing load times by 40%.</li>
-                <li data-i18n="exp.b13">Designed secure REST APIs for healthcare workforce management.</li>
-                <li data-i18n="exp.b14">Architected and maintained enterprise workforce platforms in healthcare.</li>
-                <li data-i18n="exp.b15">Mentored junior engineers on debugging, testing, and clean code practices.</li>
-              </ul>
+              <div class="titem__body">
+                <h3 data-i18n="exp.role1">Software Engineer (Full Stack)</h3>
+                <p class="titem__org" data-i18n="exp.company1">Care Systems South Asia (Pvt) Ltd · Colombo · working with US-based product teams</p>
+                <ul class="titem__bullets">
+                  <li data-i18n="exp.b11">Moved legacy monolith modules to containerised Spring Boot microservices, using Kafka, RabbitMQ, Hibernate and common design patterns.</li>
+                  <li data-i18n="exp.b12">Built secure REST APIs and middleware for the enterprise healthcare workforce-management platform used by US clients, including links to third-party insurance validation.</li>
+                  <li data-i18n="exp.b13">Designed workforce-management systems that handle large personnel and healthcare records. Wrote and tuned SQL queries and schemas.</li>
+                  <li data-i18n="exp.b14">Mentored 3+ junior engineers. Added unit tests (Mockito/JUnit) and Postman API checks, cutting post-release defects by over 60%.</li>
+                  <li data-i18n="exp.b15">Led sprint work in Agile/Scrum from requirements to production. Built and tuned React.js UIs from Figma prototypes, cutting client-side page load by about 40%.</li>
+                </ul>
+                <div class="tags"><span>Java</span><span>Spring Boot</span><span>Hibernate</span><span>Kafka</span><span>RabbitMQ</span><span>React.js</span><span>SQL</span><span>CI/CD</span></div>
+              </div>
             </article>
           </div>
         </div>
@@ -266,51 +241,49 @@
 
       <section class="section" id="skills">
         <div class="container">
-          <div class="section__head">
+          <div class="section__head reveal">
+            <p class="kicker" data-i18n="skills.kicker">Toolbox</p>
             <h2 data-i18n="skills.h2">Technical skills</h2>
-            <p class="muted" data-i18n="skills.sub">
-              Stack focused on scalable backend systems and modern frontends.
-            </p>
           </div>
 
           <div class="skills">
-            <div class="skill">
+            <div class="skill reveal">
               <h3 data-i18n="skills.backend">Backend</h3>
-              <p>Java 17, Spring Boot, Hibernate, SQL, Microservices</p>
+              <div class="tags"><span>Java 8–21</span><span>Spring Boot</span><span>Spring Data JPA</span><span>Hibernate</span><span>REST APIs</span><span>Microservices</span><span>Kafka</span><span>RabbitMQ</span><span>JWT / OAuth</span></div>
             </div>
-            <div class="skill">
+            <div class="skill reveal">
               <h3 data-i18n="skills.frontend">Frontend</h3>
-              <p>React.js, Next.js, Redux, Tailwind CSS</p>
+              <div class="tags"><span>React.js</span><span>Next.js</span><span>JavaScript</span><span>Bootstrap</span><span>Tailwind CSS</span></div>
             </div>
-            <div class="skill">
-              <h3 data-i18n="skills.cloud">Cloud / DevOps</h3>
-              <p>AWS (EC2/S3), Docker, CI/CD, Git</p>
+            <div class="skill reveal">
+              <h3 data-i18n="skills.cloud">Cloud and DevOps</h3>
+              <div class="tags"><span>AWS (EC2)</span><span>Terraform</span><span>Docker / Compose</span><span>GitHub Actions</span><span>Jenkins</span><span>Nginx</span><span>Git</span></div>
             </div>
-            <div class="skill">
-              <h3 data-i18n="skills.ways">Ways of working</h3>
-              <p>REST APIs, Clean Architecture, Agile/Scrum, Code review &amp; mentoring</p>
+            <div class="skill reveal">
+              <h3 data-i18n="skills.data">Data and tools</h3>
+              <div class="tags"><span>SQL</span><span>PostgreSQL</span><span>Supabase</span><span>Postman</span><span>JUnit / Mockito</span><span>Jira</span><span>Claude API</span></div>
             </div>
           </div>
 
-          <div class="edu">
-            <h3 data-i18n="edu.h3">Education &amp; certifications</h3>
+          <div class="edu reveal">
+            <h3 data-i18n="edu.h3">Education, certification and languages</h3>
             <ul class="edu__list">
               <li>
-                <strong data-i18n="edu.d1">BSc (Hons) in ICT — Software Technology</strong> —
-                <span data-i18n="edu.d1s">University of Sri Jayewardenepura, Sri Lanka · English medium (certified on transcript)</span>
+                <strong data-i18n="edu.d1">BSc (Hons) in ICT — Software Technology</strong>
+                <span data-i18n="edu.d1s">University of Sri Jayewardenepura, Sri Lanka · Jan 2017 – Jun 2022 · English medium (certified on transcript)</span>
               </li>
               <li>
-                <strong data-i18n="edu.d2">A/L (Engineering Technology)</strong> —
-                <span data-i18n="edu.d2s">St. Thomas’ College, Matale</span>
-                <span class="muted" data-i18n="edu.d2x">(Island Rank 46, District Rank 3 · Z-Score 2.6116)</span>
+                <strong data-i18n="edu.d3">Building with the Claude API</strong>
+                <span><span data-i18n="edu.d3s">Claude Academy (Anthropic), course completion badge</span> ·
+                  <a class="link" href="https://academy.claude.com/verify/7266057aa9b0c115db59e128442b331d" target="_blank" rel="noreferrer" data-i18n="edu.verify">verify badge</a></span>
               </li>
               <li>
-                <strong data-i18n="edu.d4">English</strong> —
-                <span data-i18n="edu.d4s">Professional working proficiency · English-medium degree · IELTS 7.0 achieved</span>
+                <strong data-i18n="edu.d2">G.C.E. Advanced Level (Engineering Technology)</strong>
+                <span data-i18n="edu.d2s">St. Thomas’ College, Matale · Island Rank 46, District Rank 3 · Z-Score 2.6116</span>
               </li>
               <li>
-                <strong data-i18n="edu.d5">Languages</strong> —
-                <span data-i18n="edu.d5s">English (Professional), Sinhalese (Native), Italian (Beginner)</span>
+                <strong data-i18n="edu.d5">Languages</strong>
+                <span data-i18n="edu.d5s">Sinhala (native), English (C1, professional), Italian (beginner)</span>
               </li>
             </ul>
           </div>
@@ -319,11 +292,12 @@
 
       <section class="section section--alt" id="about">
         <div class="container">
-          <div class="section__head">
+          <div class="section__head reveal">
+            <p class="kicker" data-i18n="about.kicker">A short intro</p>
             <h2 data-i18n="about.h2">About</h2>
           </div>
-          <p class="lead about__text" data-i18n="about.p">
-            I am a performance-driven software engineer with 4 years 9 months of production experience building healthcare SaaS, insurance integrations, and live products for international clients. Available immediately for remote full-time roles.
+          <p class="lead about__text reveal" data-i18n="about.p">
+            I am a Java back-end engineer with nearly 5 years in production. I built enterprise healthcare software for US teams, then built and deployed my own product for an Italian client. I like clear code, automated tests and systems that can be rebuilt from code. I am looking for a team in Italy that can sponsor my visa, or a remote role, where I can keep learning and ship.
           </p>
         </div>
       </section>
@@ -331,12 +305,11 @@
       <section class="section" id="contact">
         <div class="container">
           <div class="contact">
-            <div class="contact__copy">
+            <div class="contact__copy reveal">
+              <p class="kicker" data-i18n="contact.kicker">Let's talk</p>
               <h2 data-i18n="contact.h2">Contact</h2>
-              <p class="muted">
-                <span data-i18n="contact.sub">
-                  Open to remote full-time software engineering roles with international clients (EU, UK, US). I reply quickly with availability and examples.
-                </span>
+              <p class="muted" data-i18n="contact.sub">
+                I am open to software engineering roles in Italy with visa sponsorship, and to remote roles. I reply quickly and can share more code on request.
               </p>
               <div class="contact__links">
                 <a class="btn btn--primary" href="mailto:lahiruvid@gmail.com">lahiruvid@gmail.com</a>
@@ -348,20 +321,15 @@
               </div>
             </div>
 
-            <div class="contact__card card card--soft">
-              <h3 data-i18n="pitch.h3">Profile summary</h3>
-              <p>
-                <span data-i18n="pitch.p">
-                  I am a performance-driven software engineer with 4 years 9 months of production experience building healthcare SaaS, insurance integrations, and live products for international clients. Available immediately for remote full-time roles.
-                </span>
-              </p>
-              <div class="divider" role="separator" aria-hidden="true"></div>
+            <div class="contact__card card reveal">
+              <h3 data-i18n="pitch.h3">At a glance</h3>
               <div class="kvs">
+                <div class="kv"><span class="kv__k" data-i18n="kv.role">Role</span><span class="kv__v" data-i18n="kv.roleVal">Java / Spring Boot back-end engineer</span></div>
+                <div class="kv"><span class="kv__k" data-i18n="kv.exp">Experience</span><span class="kv__v" data-i18n="kv.expVal">4 years 9 months</span></div>
+                <div class="kv"><span class="kv__k" data-i18n="kv.where">Location</span><span class="kv__v" data-i18n="kv.whereVal">Sri Lanka · needs visa sponsorship for Italy</span></div>
+                <div class="kv"><span class="kv__k" data-i18n="kv.avail">Availability</span><span class="kv__v" data-i18n="kv.availVal">Immediate</span></div>
                 <div class="kv"><span class="kv__k">Email</span><span class="kv__v">lahiruvid@gmail.com</span></div>
-                <div class="kv"><span class="kv__k">Phone</span><span class="kv__v">+94 77 492 7507</span></div>
-                <div class="kv"><span class="kv__k">GitHub</span><span class="kv__v">github.com/lahiruvid</span></div>
-                <div class="kv"><span class="kv__k">Website</span><span class="kv__v">lahiruvid.github.io/Portfolio/</span></div>
-                <div class="kv"><span class="kv__k" data-i18n="kv.location">Availability</span><span class="kv__v" data-i18n="kv.locationVal">Immediate · Remote from Sri Lanka</span></div>
+                <div class="kv"><span class="kv__k">CV</span><span class="kv__v"><a class="link" href="./assets/Lahiru_Abeykoon_CV.pdf" download data-i18n="cta.cv">Download CV</a></span></div>
               </div>
             </div>
           </div>
@@ -372,12 +340,10 @@
     <footer class="footer">
       <div class="container footer__inner">
         <span class="muted">© <span id="year"></span> Lahiru Abeykoon</span>
-        <span class="muted">
-          Full-Stack Software Engineer • <a class="link" href="#top">Back to top</a>
-        </span>
+        <span class="muted"><a class="link" href="#top" data-i18n="footer.top">Back to top</a></span>
       </div>
     </footer>
 
-    <script src="./script.js?v=20260902a"></script>
+    <script src="./script.js?v=20261209a"></script>
   </body>
 </html>
